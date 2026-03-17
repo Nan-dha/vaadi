@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tutorial App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📚 Tutorial Management App</h1>
+
+  <!-- Add Student -->
+  <div class="card">
+    <h2>Add Student</h2>
+    <input type="text" id="studentName" placeholder="Enter student name">
+    <button onclick="addStudent()">Add Student</button>
+  </div>
+
+  <!-- Add Task -->
+  <div class="card">
+    <h2>Add Task</h2>
+    <input type="text" id="taskTitle" placeholder="Task title">
+    <input type="number" id="totalQuestions" placeholder="Total questions">
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <!-- Submit Work -->
+  <div class="card">
+    <h2>Submit Task</h2>
+    <select id="studentSelect"></select>
+    <select id="taskSelect"></select>
+    <input type="number" id="completed" placeholder="Completed count">
+    <button onclick="submitTask()">Submit</button>
+  </div>
+
+  <!-- Ranking -->
+  <div class="card">
+    <h2>🏆 Top 3 Students</h2>
+    <button onclick="showRanking()">Show Ranking</button>
+    <ul id="rankingList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
